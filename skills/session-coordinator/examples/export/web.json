@@ -1,0 +1,11 @@
+{
+  "owner": "Web",
+  "repo": "store",
+  "revision": "a7b901f",
+  "state": "working",
+  "writes": ["web/members"],
+  "holds": ["integration-db"],
+  "needs": [],
+  "next": "Finish the empty-list test and release integration-db.",
+  "evidence": "Test run 42 started with a mock export endpoint."
+}

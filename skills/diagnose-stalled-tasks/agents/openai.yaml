@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose Stalled Tasks"
+  short_description: "Find stalled work, retry loops, and signs of recovery"
+  default_prompt: "Use $diagnose-stalled-tasks to check these records for stalled tasks, repeated attempts, expected waits, and evidence of recovery. Reply in my language."

@@ -1,0 +1,17 @@
+{"task":"export","at":0,"step":38,"max_idle_s":900}
+{"task":"ci","at":0,"state":"failed"}
+{"task":"planner","at":0,"attempt":1,"action":"plan","input":"v2","result":"no_change"}
+{"task":"training","at":0,"completed":18,"step":0,"max_idle_s":5400}
+{"task":"sync","at":0,"completed":22,"state":"waiting","until":3900}
+{"task":"worker","at":0,"completed":4,"max_idle_s":600}
+{"task":"ci","at":60,"state":"restarting","until":180}
+{"task":"ci","at":160,"state":"done"}
+{"task":"planner","at":300,"attempt":2,"action":"plan","input":"v2","result":"no_change"}
+{"task":"export","at":300,"step":87}
+{"task":"planner","at":600,"attempt":3,"action":"plan","input":"v2","result":"no_change"}
+{"task":"worker","at":900,"completed":4}
+{"task":"worker","at":960,"completed":4,"state":"restarting","until":1080}
+{"task":"worker","at":1100,"completed":5}
+{"task":"planner","at":3600}
+{"task":"training","at":3600,"completed":18,"step":46}
+{"task":"sync","at":3600,"completed":22,"state":"waiting","until":3900}

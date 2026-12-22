@@ -1,0 +1,11 @@
+{
+  "owner": "QA",
+  "repo": "store-tests",
+  "revision": "785dc10",
+  "state": "waiting",
+  "writes": ["tests/export.py"],
+  "holds": [],
+  "needs": ["integration-db"],
+  "next": "Check actual DB availability before running the integration suite.",
+  "evidence": "Waiting for test run 42."
+}

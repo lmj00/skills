@@ -1,0 +1,11 @@
+{
+  "owner": "API",
+  "repo": "store",
+  "revision": "a7b901f",
+  "state": "decision",
+  "writes": ["server/export"],
+  "holds": [],
+  "needs": [],
+  "next": "CSV or Excel? Confirm the format before changing the response.",
+  "evidence": "Issue 17 lists both formats. No decision recorded."
+}
