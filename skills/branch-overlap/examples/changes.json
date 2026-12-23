@@ -1,0 +1,8 @@
+{
+  "base": "release-17",
+  "branches": {
+    "export-api": ["api/export.py", "contracts/export.json"],
+    "download-ui": ["ui/download.ts", "contracts/export.json"],
+    "docs": ["docs/export.md"]
+  }
+}

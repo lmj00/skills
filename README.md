@@ -1,6 +1,6 @@
 # Agent Skills
 
-**English** · [한국어](README.ko.md)
+**English** · [Korean](README.ko.md)
 
 A collection of [Agent Skills](https://agentskills.io/specification) for software development, team coordination, and research. Each skill can be installed on its own.
 
@@ -8,6 +8,7 @@ A collection of [Agent Skills](https://agentskills.io/specification) for softwar
 
 | Skill | What it helps you do |
 |---|---|
+| [branch-overlap](skills/branch-overlap/SKILL.md) | See which side changed a shared file since your last review. [Example and checks](tests/branch-overlap/README.md) |
 | [contract-sync](skills/contract-sync/SKILL.md) | Find mismatches between an API specification, the server, and its clients. |
 | [dashboard-prototype](skills/dashboard-prototype/SKILL.md) | Prototype a dashboard that shows which tasks need a decision and which can resume on their own. |
 | [diagnose-stalled-tasks](skills/diagnose-stalled-tasks/SKILL.md) | Check logs for stalled work, retry loops, and evidence of recovery. [See the comparison](tests/diagnose-stalled-tasks/README.md). |
@@ -15,6 +16,24 @@ A collection of [Agent Skills](https://agentskills.io/specification) for softwar
 | [session-coordinator](skills/session-coordinator/SKILL.md) | Divide work across people and agents and flag overlapping edits or competing resource requests. |
 | [session-handoff](skills/session-handoff/SKILL.md) | Give the next session the current revision, unfinished changes, and the next check to run. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | Take turns running local tests that share a database, port, or GPU. |
+
+## Choose how to use the skills
+
+- **Plain chat** — Provide the relevant `SKILL.md` and redacted inputs. Try [comparing change lists](tests/branch-overlap/README.md). A chat without tools can only evaluate the data you provide.
+- **Terminal or CI** — For skills with scripts, follow the instructions in the skill folder. The example below requires only Python 3.9+.
+- **Agent Skills clients** — Install individual skills using the instructions below.
+
+```sh
+python3 skills/branch-overlap/scripts/overlap.py --input skills/branch-overlap/examples/after.json --previous skills/branch-overlap/examples/before.json
+```
+
+Run from the repository root. Both snapshots have three shared paths. Only one changed on the API side. Exit code `1` indicates current overlap.
+
+```text
+CHANGED 'contracts/export.json' by api
+SAME 'docs/export.md'
+SAME 'examples/users.csv'
+```
 
 ## Install
 

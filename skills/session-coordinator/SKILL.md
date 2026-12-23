@@ -18,7 +18,7 @@ Reply in the user's language and perform only the requested actions. The workflo
 | Summarize progress | Lead with pending decisions, then flag overlapping edits and resource conflicts. List what can proceed independently. When revisiting an agreed decision, include its rationale and who would be affected. |
 | Hand off or integrate | Check the base revision, local changes, verification evidence, and next action. Distinguish each contributor's results from the combined result. |
 
-Use related skills for separate tasks only when already installed. Use `session-handoff` for handoffs across tools, `shared-test-turn` for serializing tests on one machine, and `contract-sync` for API differences between providers and consumers. Install skills or invoke other agents only when requested.
+Use related skills for separate tasks only when already installed. Use `branch-overlap` for committed changes in the same repository, `session-handoff` for handoffs across tools, `shared-test-turn` for serializing tests on one machine, and `contract-sync` for API differences between providers and consumers. Install skills or invoke other agents only when requested.
 
 ## Define ownership
 

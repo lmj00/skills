@@ -8,6 +8,7 @@
 
 | 스킬 | 하는 일 |
 |---|---|
+| [branch-overlap](skills/branch-overlap/SKILL.md) | 검토했던 공통 경로 중 어느 브랜치가 어떤 파일을 다시 바꿨는지 찾습니다. [예시와 검증](tests/branch-overlap/README.ko.md) |
 | [contract-sync](skills/contract-sync/SKILL.md) | API 명세와 서버, 클라이언트 구현이 서로 어긋난 부분을 찾습니다. |
 | [dashboard-prototype](skills/dashboard-prototype/SKILL.md) | 사용자 결정이 필요한 작업과 자동으로 재개될 작업을 구분하는 대시보드 시안을 만듭니다. |
 | [diagnose-stalled-tasks](skills/diagnose-stalled-tasks/SKILL.md) | 실행 기록에서 정체와 반복 시도를 찾고 실제로 복구됐는지 확인합니다. [비교 결과 보기](tests/diagnose-stalled-tasks/README.ko.md) |
@@ -15,6 +16,24 @@
 | [session-coordinator](skills/session-coordinator/SKILL.md) | 사람과 에이전트에게 작업을 나누고 수정 범위나 자원 사용이 겹치는지 확인합니다. |
 | [session-handoff](skills/session-handoff/SKILL.md) | 다음 세션에 기준 리비전과 미완료 변경 사항, 이어서 확인할 내용을 전달합니다. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | 같은 컴퓨터에서 DB, 포트, GPU를 공유하는 테스트가 차례로 실행되도록 합니다. |
+
+## 도구에 관계없이 시작하기
+
+- **일반 채팅** — 원하는 스킬의 `SKILL.md`와 민감한 내용을 지운 입력을 함께 전달합니다. [두 시점의 변경 목록 비교하기](tests/branch-overlap/README.ko.md)처럼 제공한 자료 안에서만 판단할 수 있습니다.
+- **터미널·CI** — 실행 스크립트가 포함된 스킬은 해당 폴더의 안내를 따라 직접 실행할 수 있습니다. 아래 예제는 Python 3.9 이상만 필요합니다.
+- **Agent Skills 지원 도구** — 아래 설치 방법으로 필요한 스킬을 선택하세요.
+
+```sh
+python3 skills/branch-overlap/scripts/overlap.py --input skills/branch-overlap/examples/after.json --previous skills/branch-overlap/examples/before.json
+```
+
+저장소 루트에서 실행합니다. 공통 경로는 전후 모두 3개지만, API 쪽에서 바뀐 파일은 하나입니다. 종료 코드 `1`은 현재 겹치는 경로가 있다는 뜻입니다.
+
+```text
+CHANGED 'contracts/export.json' by api
+SAME 'docs/export.md'
+SAME 'examples/users.csv'
+```
 
 ## 설치
 

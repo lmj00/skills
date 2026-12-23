@@ -1,0 +1,15 @@
+{
+  "base": "release-17",
+  "branches": {
+    "api": {
+      "contracts/export.json": "schema-a1",
+      "examples/users.csv": "csv-a1",
+      "docs/export.md": "guide-a1"
+    },
+    "web": {
+      "contracts/export.json": "schema-w1",
+      "examples/users.csv": "csv-w1",
+      "docs/export.md": "guide-w1"
+    }
+  }
+}

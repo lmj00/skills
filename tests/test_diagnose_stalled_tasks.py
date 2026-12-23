@@ -107,14 +107,21 @@ class TestTaskDiagnosis(unittest.TestCase):
     def test_portable_input_and_output(self):
         # Simulate a redirected Windows console, preserving the same UTF-8 byte stream.
         rows = [
-            dict(task="ci", at=i, attempt=i, action="실행", input="修正", result="실패")
+            dict(
+                task="ci",
+                at=i,
+                attempt=i,
+                action="run → test",
+                input="v1 → v2",
+                result="failed ✗",
+            )
             for i in range(3)
         ]
         raw = (
             "\r\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\r\n"
         ).encode("utf-8-sig")
         with tempfile.TemporaryDirectory() as folder:
-            path = Path(folder) / "작업 기록 1.jsonl"
+            path = Path(folder) / "task log № 1.jsonl"
             path.write_bytes(raw)
             for arg in ("-", str(path)):
                 with self.subTest(source=arg):

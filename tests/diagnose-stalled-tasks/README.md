@@ -1,6 +1,6 @@
 # Is the task making progress?
 
-**English** · [한국어](README.ko.md) · [Skill](../../skills/diagnose-stalled-tasks/SKILL.md) · [Sample observations](../../skills/diagnose-stalled-tasks/examples/tasks.jsonl)
+**English** · [Korean](README.ko.md) · [Skill](../../skills/diagnose-stalled-tasks/SKILL.md) · [Sample observations](../../skills/diagnose-stalled-tasks/examples/tasks.jsonl)
 
 A job can refresh its status every five minutes and still make no progress. A healthy job can also take an hour to produce its first output. What evidence separates the two?
 
