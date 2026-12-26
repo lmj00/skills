@@ -1,0 +1,13 @@
+INFO turn=b1 event=started
+INFO turn=b2 event=started
+INFO turn=b2 event=failed
+INFO turn=b1 event=done
+INFO turn=b3 event=started
+INFO turn=b4 event=started
+WARN turn=b4 event=failed
+INFO turn=b5 event=started
+INFO turn=b6 event=started
+WARN turn=b6 event=failed
+INFO turn=b7 event=started
+WARN turn=b3 event=failed
+WARN turn=b9 event=rejected

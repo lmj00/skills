@@ -1,0 +1,11 @@
+id,eligible,shortlisted,displayed
+a1,fail,-,-
+a2,fail,-,-
+a3,fail,-,-
+a4,fail,-,-
+a5,fail,-,-
+a6,fail,-,-
+a7,pass,fail,-
+a8,pass,fail,-
+a9,pass,pass,fail
+a10,pass,pass,pass

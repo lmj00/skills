@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace Decision Loss"
+  short_description: "Find where eligible actions stop progressing"
+  default_prompt: "Use $trace-decision-loss to inspect my code and existing logs, locate where the action drops out, and distinguish missing evidence from failures."

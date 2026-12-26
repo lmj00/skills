@@ -16,6 +16,7 @@ A collection of [Agent Skills](https://agentskills.io/specification) for softwar
 | [session-coordinator](skills/session-coordinator/SKILL.md) | Divide work across people and agents and flag overlapping edits or competing resource requests. |
 | [session-handoff](skills/session-handoff/SKILL.md) | Give the next session the current revision, unfinished changes, and the next check to run. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | Take turns running local tests that share a database, port, or GPU. |
+| [trace-decision-loss](skills/trace-decision-loss/SKILL.md) | Trace missing actions through source code and existing logs. Separate blocked decisions from missing evidence. [Raw log examples](tests/trace-decision-loss/README.md) |
 
 ## Choose how to use the skills
 

@@ -1,0 +1,12 @@
+[
+  {"item_id":101, "policy":{"visible":false}},
+  {"item_id":102, "policy":{"visible":false}},
+  {"item_id":103, "policy":{"visible":false}},
+  {"item_id":104, "policy":{"visible":false}},
+  {"item_id":105, "policy":{"visible":false}},
+  {"item_id":106, "policy":{"visible":false}},
+  {"item_id":107, "policy":{"visible":true}, "rank":"dropped"},
+  {"item_id":108, "policy":{"visible":true}, "rank":"dropped"},
+  {"item_id":109, "policy":{"visible":true}, "rank":"kept", "rendered":false},
+  {"item_id":110, "policy":{"visible":true}, "rank":"kept", "rendered":true}
+]

@@ -1,0 +1,11 @@
+id,available,selected,started,succeeded
+b1,pass,pass,pass,pass
+b2,pass,pass,pass,fail
+b3,pass,pass,pass,fail
+b4,pass,pass,pass,fail
+b5,pass,pass,pass,unknown
+b6,pass,pass,pass,fail
+b7,pass,pass,pass,unknown
+b8,pass,fail,-,-
+b9,pass,pass,fail,-
+b10,fail,-,-,-

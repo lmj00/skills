@@ -16,6 +16,7 @@
 | [session-coordinator](skills/session-coordinator/SKILL.md) | 사람과 에이전트에게 작업을 나누고 수정 범위나 자원 사용이 겹치는지 확인합니다. |
 | [session-handoff](skills/session-handoff/SKILL.md) | 다음 세션에 기준 리비전과 미완료 변경 사항, 이어서 확인할 내용을 전달합니다. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | 같은 컴퓨터에서 DB, 포트, GPU를 공유하는 테스트가 차례로 실행되도록 합니다. |
+| [trace-decision-loss](skills/trace-decision-loss/SKILL.md) | 프로젝트 코드와 기존 로그에서 행동이 막힌 단계를 찾고 실패와 기록 누락을 구분합니다. [원본 로그 예제](tests/trace-decision-loss/README.ko.md) |
 
 ## 도구에 관계없이 시작하기
 
