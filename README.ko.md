@@ -12,7 +12,7 @@
 | [contract-sync](skills/contract-sync/SKILL.md) | API 명세와 서버, 클라이언트 구현이 서로 어긋난 부분을 찾습니다. |
 | [dashboard-prototype](skills/dashboard-prototype/SKILL.md) | 사용자 결정이 필요한 작업과 자동으로 재개될 작업을 구분하는 대시보드 시안을 만듭니다. |
 | [diagnose-stalled-tasks](skills/diagnose-stalled-tasks/SKILL.md) | 실행 기록에서 정체와 반복 시도를 찾고 실제로 복구됐는지 확인합니다. [비교 결과 보기](tests/diagnose-stalled-tasks/README.ko.md) |
-| [experiment-verdict](skills/experiment-verdict/SKILL.md) | 반복 실험 결과를 기준안과 비교하고 변경안을 채택할 근거가 충분한지 판단합니다. |
+| [experiment-verdict](skills/experiment-verdict/SKILL.md) | 기존 방식보다 나아진 결과가 단순한 방법에도 이기는지, 특정 작업을 빼면 결론이 바뀌는지 확인합니다. [CSV 예제 두 가지](tests/experiment-verdict/README.ko.md) |
 | [session-coordinator](skills/session-coordinator/SKILL.md) | 사람과 에이전트에게 작업을 나누고 수정 범위나 자원 사용이 겹치는지 확인합니다. |
 | [session-handoff](skills/session-handoff/SKILL.md) | 다음 세션에 기준 리비전과 미완료 변경 사항, 이어서 확인할 내용을 전달합니다. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | 같은 컴퓨터에서 DB, 포트, GPU를 공유하는 테스트가 차례로 실행되도록 합니다. |

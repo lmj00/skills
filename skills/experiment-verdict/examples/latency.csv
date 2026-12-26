@@ -1,0 +1,10 @@
+group,run,variant,value
+search,1,baseline,80
+search,1,candidate,95
+search,1,naive,100
+export,1,baseline,300
+export,1,candidate,90
+export,1,naive,250
+list,1,baseline,60
+list,1,candidate,65
+list,1,naive,80

@@ -12,7 +12,7 @@ A collection of [Agent Skills](https://agentskills.io/specification) for softwar
 | [contract-sync](skills/contract-sync/SKILL.md) | Find mismatches between an API specification, the server, and its clients. |
 | [dashboard-prototype](skills/dashboard-prototype/SKILL.md) | Prototype a dashboard that shows which tasks need a decision and which can resume on their own. |
 | [diagnose-stalled-tasks](skills/diagnose-stalled-tasks/SKILL.md) | Check logs for stalled work, retry loops, and evidence of recovery. [See the comparison](tests/diagnose-stalled-tasks/README.md). |
-| [experiment-verdict](skills/experiment-verdict/SKILL.md) | Compare repeated experiments against a baseline and explain whether the evidence supports a change. |
+| [experiment-verdict](skills/experiment-verdict/SKILL.md) | Check whether a benchmark gain survives a simple alternative and the removal of any one workload. [Two examples with CSV files](tests/experiment-verdict/README.md) |
 | [session-coordinator](skills/session-coordinator/SKILL.md) | Divide work across people and agents and flag overlapping edits or competing resource requests. |
 | [session-handoff](skills/session-handoff/SKILL.md) | Give the next session the current revision, unfinished changes, and the next check to run. |
 | [shared-test-turn](skills/shared-test-turn/SKILL.md) | Take turns running local tests that share a database, port, or GPU. |

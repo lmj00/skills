@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Verdict"
+  short_description: "Check if benchmark gains survive a simpler baseline"
+  default_prompt: "Use $experiment-verdict to review my results against the previous version and a simple alternative, then identify any workload that reverses the decision."
